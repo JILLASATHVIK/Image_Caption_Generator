@@ -1,0 +1,16 @@
+# Ignore model folder
+model/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
